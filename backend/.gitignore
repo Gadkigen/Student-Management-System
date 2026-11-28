@@ -1,0 +1,21 @@
+#Dependencies
+node_modules/
+**/node_modules/
+/node_modules
+
+#Environment secrets
+.env
+.env.*
+| .env.example
+
+#logs
+*.log
+logs/
+
+#Build folders
+dist/
+build/
+
+#Systems files
+.DS_Store
+Thumbs.db
